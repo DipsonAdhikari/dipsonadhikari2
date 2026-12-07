@@ -140,7 +140,8 @@ button {
 .nav-links a,
 .nav-cta,
 .btn,
-.contact-links a {
+.contact-links a,
+.contact-links .contact-detail {
   align-items: center;
   display: inline-flex;
 }
@@ -917,7 +918,8 @@ main {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.contact-links a {
+.contact-links a,
+.contact-links .contact-detail {
   background:
     linear-gradient(135deg, rgba(255, 255, 255, 0.045), rgba(56, 217, 150, 0.035)),
     var(--panel);
