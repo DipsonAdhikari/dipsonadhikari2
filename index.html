@@ -5,17 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta
     name="description"
-    content="Dipson Adhikari portfolio: computer engineering, JavaScript, Python, data, AI automation, academic coursework, and video editing."
+    content="Dipson Adhikari — Computer Engineering graduate (2026) from Kathmandu, Nepal. JavaScript and Python developer, Power BI data dashboards, AI automation, and freelance video editing."
   >
-  <title>Dipson Adhikari | Computer Engineering Portfolio</title>
+  <meta name="theme-color" content="#08100d">
+  <meta property="og:title" content="Dipson Adhikari | Computer Engineer">
+  <meta property="og:description" content="JavaScript & Python projects, data dashboards, AI automation and video editing.">
+  <meta property="og:image" content="https://dipson.com.np/images/dipson4.png">
+  <meta property="og:url" content="https://dipson.com.np/">
+  <title>Dipson Adhikari | Computer Engineer &amp; Developer</title>
+  <link rel="icon" href="images/logo.png" type="image/png">
+
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (!theme) {
+        theme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.classList.add('js-enabled');
+    })();
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   >
-  <link rel="stylesheet" href="styles.css">
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
@@ -23,425 +40,612 @@
     crossorigin="anonymous"
     referrerpolicy="no-referrer"
   >
-  <script>
-    document.documentElement.classList.add('js-enabled');
-  </script>
+  <link rel="stylesheet" href="styles.css?v=20261210b">
 </head>
 <body>
-  <div class="page-shell">
-    <header class="site-header">
-      <nav class="navbar">
-        <a class="brand" href="#home" aria-label="Dipson Adhikari home">
-          <span class="brand-mark">
-            <img src="images/logo.png" alt="Dipson Adhikari logo">
-          </span>
-          <span class="brand-copy">
-            <span class="brand-name">Dipson Adhikari</span>
-          </span>
-        </a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Dipson Adhikari, back to top">
+        <img src="images/logo.png" alt="" width="40" height="40">
+        <span>Dipson Adhikari</span>
+      </a>
+
+      <div class="nav-panel" id="site-menu">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-small btn-primary nav-cv" href="Dipson-Adhikari-CV.pdf?v=20261210b" target="_blank" rel="noopener">
+          <i class="fas fa-file-download" aria-hidden="true"></i>
+          <span>CV</span>
+        </a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch colour theme">
+          <i class="fas fa-moon" aria-hidden="true"></i>
+          <i class="fas fa-sun" aria-hidden="true"></i>
+        </button>
         <button
-          class="menu-toggle"
+          class="icon-btn menu-toggle"
           type="button"
           aria-expanded="false"
           aria-controls="site-menu"
-          aria-label="Toggle navigation"
+          aria-label="Open menu"
         >
-          <span></span>
-          <span></span>
-          <span></span>
+          <span></span><span></span><span></span>
         </button>
+      </div>
+    </nav>
+  </header>
 
-        <div class="nav-panel" id="site-menu">
-          <ul class="nav-links">
-            <li>
-              <a href="#profile">
-                <i class="fas fa-user" aria-hidden="true"></i>
-                <span>Profile</span>
-              </a>
-            </li>
-            <li>
-              <a href="#toolkit">
-                <i class="fas fa-layer-group" aria-hidden="true"></i>
-                <span>Toolkit</span>
-              </a>
-            </li>
-            <li>
-              <a href="#education">
-                <i class="fas fa-graduation-cap" aria-hidden="true"></i>
-                <span>Education</span>
-              </a>
-            </li>
-            <li>
-              <a href="#work">
-                <i class="fas fa-folder-open" aria-hidden="true"></i>
-                <span>Work</span>
-              </a>
-            </li>
-          </ul>
-          <a class="nav-cta" href="#contact">
-            <i class="fas fa-paper-plane" aria-hidden="true"></i>
-            <span>Contact</span>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero container" id="home">
+      <div class="hero-copy reveal">
+        <p class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          Open to junior developer roles &amp; freelance work
+        </p>
+
+        <h1>Hi, I'm <span class="gradient-text">Dipson Adhikari</span></h1>
+
+        <p class="hero-lead">
+          A 2026 Computer Engineering graduate from Kathmandu. I build apps with
+          <strong>JavaScript</strong> and <strong>Python</strong>, turn raw data into clear
+          <strong>dashboards</strong>, and edit <strong>videos</strong> that keep people watching.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">
+            <i class="fas fa-arrow-down" aria-hidden="true"></i>
+            <span>See my projects</span>
+          </a>
+          <a class="btn btn-secondary" href="Dipson-Adhikari-CV.pdf?v=20261210b" target="_blank" rel="noopener">
+            <i class="fas fa-file-download" aria-hidden="true"></i>
+            <span>Download CV</span>
+          </a>
+          <a class="text-link" href="https://www.upwork.com/freelancers/~0199b065434575be6b" target="_blank" rel="noopener">
+            Hire me on Upwork <i class="fas fa-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
-      </nav>
-    </header>
 
-    <main>
-      <section class="hero-section" id="home">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Code / Data / AI Automation / Video Editing</p>
-          <h1>Hi, I'm <span>Dipson Adhikari</span></h1>
-          <p class="hero-description">
-            I come from a computer engineering background and I am shaping my work around two
-            practical directions: building software systems with JavaScript/Python, and producing
-            polished AI-assisted video content.
+        <dl class="hero-facts">
+          <div>
+            <dt>Degree</dt>
+            <dd>BE Computer Engineering</dd>
+          </div>
+          <div>
+            <dt>Based in</dt>
+            <dd>Kathmandu, Nepal</dd>
+          </div>
+          <div>
+            <dt>Focus</dt>
+            <dd>Web · Data · Video</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="hero-visual reveal reveal-delay">
+        <div class="portrait-frame">
+          <img src="images/dipson4.png" alt="Portrait of Dipson Adhikari" width="400" height="400">
+        </div>
+        <div class="float-card float-card-top">
+          <i class="fab fa-js-square" aria-hidden="true"></i>
+          <i class="fab fa-python" aria-hidden="true"></i>
+          <i class="fab fa-react" aria-hidden="true"></i>
+          <span>Code</span>
+        </div>
+        <div class="float-card float-card-bottom">
+          <i class="fas fa-chart-bar" aria-hidden="true"></i>
+          <span>Power BI · SQL · Snowflake</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container reveal" id="about">
+      <div class="section-head">
+        <p class="eyebrow">About</p>
+        <h2>An engineer by training who likes building things.</h2>
+        <p>
+          My degree at Kathmandu Engineering College covered everything from 8085 assembly and
+          digital logic to networks, databases, simulation and AI. These days I put that to use in
+          three areas:
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <article class="card about-card">
+          <span class="card-icon"><i class="fas fa-code" aria-hidden="true"></i></span>
+          <h3>Build</h3>
+          <p>
+            Web and mobile apps with JavaScript, React and React Native, backed by Supabase and
+            deployed on Vercel, plus Python for scripting, computer vision and ML experiments.
           </p>
+        </article>
+        <article class="card about-card">
+          <span class="card-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></span>
+          <h3>Analyze</h3>
+          <p>
+            SQL, data warehousing and BI. I model data and build Power BI dashboards that answer
+            real business questions.
+          </p>
+        </article>
+        <article class="card about-card">
+          <span class="card-icon"><i class="fas fa-film" aria-hidden="true"></i></span>
+          <h3>Create</h3>
+          <p>
+            Freelance video editing in DaVinci Resolve, Premiere Pro and CapCut, with AI tools
+            for visuals, voice and faster workflows.
+          </p>
+        </article>
+      </div>
+    </section>
 
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#work">
-              <i class="fas fa-folder-open" aria-hidden="true"></i>
-              View Work
-            </a>
-            <a
-              class="btn btn-secondary"
-              href="https://www.upwork.com/freelancers/~0199b065434575be6b"
-              target="_blank"
-              rel="noreferrer"
-              data-tooltip="Available for short-form edits, AI-assisted video workflows, pacing, captions, and polished creator content."
+    <!-- PROJECTS -->
+    <section class="section container reveal" id="projects">
+      <div class="section-head section-head-split">
+        <div>
+          <p class="eyebrow">Projects</p>
+          <h2>Things I've built and worked on.</h2>
+        </div>
+        <a class="text-link" href="https://github.com/DipsonAdhikari" target="_blank" rel="noopener">
+          All repositories on GitHub <i class="fas fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+
+      <div class="project-grid">
+        <!-- Rising Dawn -->
+        <article class="card project-card project-feature project-wide">
+          <a
+            class="project-visual image-visual"
+            href="https://risingdawn.vercel.app/"
+            target="_blank"
+            rel="noopener"
+            aria-label="Open the Rising Dawn website"
+          >
+            <img
+              src="images/risingdawn.png?v=1"
+              alt="Rising Dawn home page showing clan, member and war win counts"
+              width="1280"
+              height="800"
             >
-              <i class="fas fa-cut" aria-hidden="true"></i>
-              Hire Me
+          </a>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag">Full-stack web</span>
+              <span class="tag tag-muted">Passion project · 2026</span>
+            </div>
+            <h3>Rising Dawn</h3>
+            <p>
+              The website for a Clash of Clans community of 8 clans and 370+ members, with live clan
+              data from the official game API.
+            </p>
+            <p>
+              Its <strong>Lazy CWL</strong> feature runs monthly Clan War League sign-ups: players register
+              with Discord or a verified game account, and staff place them into clans from a private
+              panel with auto-assign, bulk import and CSV export.
+            </p>
+            <ul class="stack" aria-label="Tech stack">
+              <li>JavaScript</li><li>Node.js serverless</li><li>Supabase</li><li>Discord OAuth2</li><li>Clash of Clans API</li><li>Vercel</li>
+            </ul>
+            <div class="project-links">
+              <a class="project-link" href="https://risingdawn.vercel.app/" target="_blank" rel="noopener">
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live site
+              </a>
+              <a class="project-link" href="https://risingdawn.vercel.app/lazy-cwl" target="_blank" rel="noopener">
+                <i class="fas fa-trophy" aria-hidden="true"></i> Lazy CWL
+              </a>
+              <a class="project-link" href="https://github.com/DipsonAdhikari/risingdawn" target="_blank" rel="noopener">
+                <i class="fab fa-github" aria-hidden="true"></i> View code
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- StudyPulse -->
+        <article class="card project-card project-feature">
+          <div class="project-visual app-visual" aria-hidden="true">
+            <div class="app-phone">
+              <div class="app-bar"><span>StudyPulse</span><i class="fas fa-bolt"></i></div>
+              <div class="app-tiles">
+                <span><i class="fas fa-book"></i>Subjects</span>
+                <span><i class="fas fa-calendar-alt"></i>Planner</span>
+                <span><i class="fas fa-stopwatch"></i>Timer</span>
+                <span><i class="fas fa-check-square"></i>Tasks</span>
+                <span><i class="fas fa-chart-pie"></i>Stats</span>
+                <span><i class="fas fa-cog"></i>Settings</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag">Mobile app</span>
+              <span class="tag tag-muted">Personal · 2026</span>
+            </div>
+            <h3>StudyPulse</h3>
+            <p>
+              A cross-platform study planner with sign-in, subjects, a weekly planner, a focus
+              timer, tasks and progress charts. User data is stored in Supabase.
+            </p>
+            <ul class="stack" aria-label="Tech stack">
+              <li>React Native</li><li>Expo</li><li>TypeScript</li><li>Supabase</li><li>Zustand</li>
+            </ul>
+            <a class="project-link" href="https://github.com/DipsonAdhikari/studypulse" target="_blank" rel="noopener">
+              <i class="fab fa-github" aria-hidden="true"></i> View code
             </a>
           </div>
+        </article>
 
-          <div class="hero-value-strip" aria-label="Quick strengths">
-            <span>JavaScript / Python</span>
-            <span>Data + BI</span>
-            <span>AI Automation</span>
-            <span>Video Editing</span>
-          </div>
-        </div>
-
-        <aside class="identity-card reveal reveal-delay" aria-label="Portfolio identity card">
-          <div class="portrait-window">
-            <img src="images/dipson4.png" alt="Portrait of Dipson Adhikari">
-          </div>
-          <div class="identity-content">
-            <p class="eyebrow">Current Build Path</p>
-            <h2>Engineering depth with modern AI workflows.</h2>
+        <!-- Power BI -->
+        <article class="card project-card project-feature">
+          <a
+            class="project-visual image-visual"
+            href="images/powerbi-dashboard.png"
+            target="_blank"
+            rel="noopener"
+            aria-label="Open full-size Power BI dashboard screenshot"
+          >
+            <img
+              src="images/powerbi-dashboard.png"
+              alt="Power BI sales performance dashboard with KPIs, sales trend, category and regional charts, and a map of Nepal"
+              loading="lazy"
+              width="1212"
+              height="683"
+            >
+          </a>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag">Data &amp; BI</span>
+              <span class="tag tag-muted">DWBI · 2026</span>
+            </div>
+            <h3>Nepal Sales Performance Dashboard</h3>
             <p>
-              JS/Python development, data systems, automation, BI, and creative video editing.
+              An interactive Power BI report built on 2019–2025 sales data across Nepal's provinces:
+              KPIs, year-over-year growth, plan vs. actual by category, segments and a regional map.
             </p>
+            <ul class="stack" aria-label="Tech stack">
+              <li>Power BI</li><li>DAX</li><li>Data modelling</li><li>CSV / ETL</li>
+            </ul>
+            <a class="project-link" href="https://github.com/DipsonAdhikari/powerBI-DWBI" target="_blank" rel="noopener">
+              <i class="fab fa-github" aria-hidden="true"></i> View files
+            </a>
           </div>
-        </aside>
-      </section>
+        </article>
 
-      <section class="section profile-section reveal" id="profile">
-        <div class="section-heading">
-          <p class="eyebrow">Profile</p>
-          <h2>Where my engineering background meets practical digital work.</h2>
-        </div>
-
-        <div class="profile-layout">
-          <article class="profile-panel main-panel">
-            <h3>Developer Direction</h3>
-            <p>
-              I am strongest when I can connect fundamentals with practical building: interfaces,
-              APIs, scripts, database-backed projects, dashboards, automation workflows, and clean
-              project structure. JavaScript and Python are the two most important tracks in my
-              current learning and project direction.
-            </p>
-          </article>
-
-          <article class="profile-panel">
-            <h3>Creative Direction</h3>
-            <p>
-              I also work with video editing and AI video generation. That means creator-focused
-              edits, pacing, voice and visual tools, AI-generated scenes, and content that feels
-              polished rather than randomly generated.
-            </p>
-          </article>
-
-          <article class="profile-panel">
-            <h3>Engineering Base</h3>
-            <p>
-              My bachelor's coursework adds hardware, low-level programming, electronics, digital
-              logic, microprocessors, operating systems, networks, simulation, AI, and data systems
-              underneath the modern tools.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section toolkit-section reveal" id="toolkit">
-        <div class="section-heading split-heading">
-          <div>
-            <p class="eyebrow">Tools I Work With</p>
-            <h2>Grouped by the kind of work each skill supports.</h2>
+        <!-- Ticket Bot -->
+        <article class="card project-card project-feature">
+          <div class="project-visual app-visual" aria-hidden="true">
+            <div class="app-phone">
+              <div class="app-bar"><span>Ticket Bot</span><i class="fab fa-discord"></i></div>
+              <div class="app-tiles">
+                <span><i class="fas fa-ticket-alt"></i>Open</span>
+                <span><i class="fas fa-hand-paper"></i>Claim</span>
+                <span><i class="fas fa-user-plus"></i>Add</span>
+                <span><i class="fas fa-lock"></i>Close</span>
+                <span><i class="fas fa-file-alt"></i>Transcript</span>
+                <span><i class="fas fa-sliders-h"></i>Customize</span>
+              </div>
+            </div>
           </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="tag">Discord bot</span>
+              <span class="tag tag-muted">Personal · 2026</span>
+            </div>
+            <h3>Ticket Bot</h3>
+            <p>
+              A serverless support-ticket bot for multiple Discord servers, with private ticket
+              channels, staff claiming, per-server customization and saved HTML transcripts.
+            </p>
+            <ul class="stack" aria-label="Tech stack">
+              <li>Node.js</li><li>Discord API</li><li>Upstash Redis</li><li>Vercel</li>
+            </ul>
+            <a class="project-link" href="https://github.com/DipsonAdhikari/ticket-bot" target="_blank" rel="noopener">
+              <i class="fab fa-github" aria-hidden="true"></i> View code
+            </a>
+          </div>
+        </article>
+
+        <!-- GestureFlow -->
+        <article class="card project-card">
+          <span class="card-icon"><i class="fas fa-hand-paper" aria-hidden="true"></i></span>
+          <div class="project-meta">
+            <span class="tag">AI · Computer vision</span>
+            <span class="tag tag-muted">Team of 4 · 3rd year</span>
+          </div>
+          <h3>GestureFlow</h3>
           <p>
-            JavaScript and Python are the main development tracks, supported by computer
-            engineering coursework, data systems, automation tools, and creative production tools.
+            Real-time hand-gesture recognition that controls system input and navigation. It uses a
+            CNN trained with TensorFlow/Keras and has a Tkinter desktop app and a Flask web app.
           </p>
-        </div>
+          <ul class="stack" aria-label="Tech stack">
+            <li>Python</li><li>TensorFlow</li><li>OpenCV</li><li>Flask</li>
+          </ul>
+          <a class="project-link" href="https://github.com/DipsonAdhikari/GestureFlow" target="_blank" rel="noopener">
+            <i class="fab fa-github" aria-hidden="true"></i> View code
+          </a>
+        </article>
 
-        <div class="toolkit-grid">
-          <article class="toolkit-card featured-toolkit">
-            <span class="toolkit-label">Primary</span>
-            <h3>JavaScript Development</h3>
-            <p>Frontend and backend web foundations for modern interfaces and APIs.</p>
-            <div class="chip-group">
-              <span>JavaScript</span>
-              <span>React</span>
-              <span>Node.js</span>
-              <span>Express.js</span>
-              <span>REST APIs</span>
-              <span>MERN</span>
-              <span>MEAN</span>
-              <span>PERN</span>
-            </div>
-          </article>
-
-          <article class="toolkit-card featured-toolkit">
-            <span class="toolkit-label">Primary</span>
-            <h3>Python Development</h3>
-            <p>Backend practice, automation, computer vision, GUI work, and ML experiments.</p>
-            <div class="chip-group">
-              <span>Python</span>
-              <span>Django</span>
-              <span>Flask</span>
-              <span>OpenCV</span>
-              <span>Tkinter</span>
-              <span>Automation</span>
-              <span>Machine Learning</span>
-            </div>
-          </article>
-
-          <article class="toolkit-card">
-            <span class="toolkit-label">Engineering</span>
-            <h3>Computer Engineering Core</h3>
-            <div class="chip-group">
-              <span>C</span>
-              <span>C++</span>
-              <span>Fortran</span>
-              <span>DSA</span>
-              <span>OOP</span>
-              <span>VHDL/HDL</span>
-              <span>8085/8086</span>
-              <span>MATLAB</span>
-            </div>
-          </article>
-
-          <article class="toolkit-card">
-            <span class="toolkit-label">Data</span>
-            <h3>Data, BI, and Big Data</h3>
-            <div class="chip-group">
-              <span>SQL</span>
-              <span>MySQL</span>
-              <span>Microsoft SSMS</span>
-              <span>Supabase</span>
-              <span>MongoDB</span>
-              <span>Power BI</span>
-              <span>Snowflake</span>
-              <span>Hadoop</span>
-              <span>Apache Spark</span>
-            </div>
-          </article>
-
-          <article class="toolkit-card">
-            <span class="toolkit-label">Automation</span>
-            <h3>AI and Workflow Tools</h3>
-            <div class="chip-group">
-              <span>n8n</span>
-              <span>Claude Code</span>
-              <span>AI Agents</span>
-              <span>Prompting</span>
-              <span>Data Mining</span>
-              <span>WEKA/MATLAB</span>
-            </div>
-          </article>
-
-          <article class="toolkit-card">
-            <span class="toolkit-label">Production</span>
-            <h3>Creative Video and Mobile</h3>
-            <div class="chip-group">
-              <span>Video Editing</span>
-              <span>DaVinci Resolve</span>
-              <span>Premiere Pro</span>
-              <span>CapCut</span>
-              <span>Sora</span>
-              <span>Veo</span>
-              <span>Flutter</span>
-              <span>React Native</span>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section education-section reveal" id="education">
-        <div class="section-heading">
-          <p class="eyebrow">Education</p>
-          <h2>Academic path and engineering coursework.</h2>
-        </div>
-
-        <div class="education-grid">
-          <article class="education-card">
-            <span>Secondary Education</span>
-            <h3>Manakamana Secondary School</h3>
-            <p>Grade: <strong>A+</strong></p>
-          </article>
-
-          <article class="education-card">
-            <span>High School</span>
-            <h3>Kathmandu Model College</h3>
-            <p>Grade: <strong>A</strong></p>
-            <p>Science with Computer Science Major</p>
-          </article>
-
-          <article class="education-card">
-            <span>Bachelors</span>
-            <h3>Kathmandu Engineering College</h3>
-            <p>Grade: <strong>A</strong></p>
-            <p>Bachelors in Computer Engineering</p>
-          </article>
-        </div>
-
-        <div class="coursework-showcase">
-          <div class="coursework-intro">
-            <p class="eyebrow">IOE BCT Coursework</p>
-            <h3>What the bachelor's degree added beyond modern web tools.</h3>
-            <p>
-              The coursework covered software, electronics, low-level systems, networks, AI,
-              databases, simulation, data mining, and big-data technologies.
-            </p>
+        <!-- SWIFTO -->
+        <article class="card project-card">
+          <span class="card-icon"><i class="fas fa-shopping-basket" aria-hidden="true"></i></span>
+          <div class="project-meta">
+            <span class="tag">Product design</span>
+            <span class="tag tag-muted">Team of 4 · 4th year</span>
           </div>
-
-          <div class="coursework-list">
-            <details open>
-              <summary>Programming and software foundations</summary>
-              <p>
-                C and Fortran in Computer Programming, Object Oriented Programming, Data Structure
-                and Algorithm, Software Engineering, OOAD, Operating System, DBMS, Information
-                System, Internet and Intranet.
-              </p>
-            </details>
-
-            <details>
-              <summary>Hardware, architecture, and low-level labs</summary>
-              <p>
-                Digital Logic with HDL/VHDL-style implementation, Electronics Devices and Circuit,
-                Computer Organization and Architecture, Embedded System, 8085/8086 microprocessor
-                programming using emulator-based practical work.
-              </p>
-            </details>
-
-            <details>
-              <summary>Networks, signals, simulation, and systems</summary>
-              <p>
-                Data Communication, Computer Networks and Security, Distributed System, Digital
-                Signal Analysis and Processing, Simulation and Modeling with GPSS, MATLAB, Python,
-                queueing systems, random numbers, Markov chains, and output analysis.
-              </p>
-            </details>
-
-            <details>
-              <summary>Chosen data electives</summary>
-              <p>
-                Data Mining and Warehousing, Big Data Technologies, and Data Warehousing and
-                Business Intelligence, including classification, clustering, association analysis,
-                OLAP, Hadoop, MapReduce, HBase, Elasticsearch, and practical data-analysis tools.
-              </p>
-            </details>
-          </div>
-        </div>
-      </section>
-
-      <section class="section work-section reveal" id="work">
-        <div class="section-heading split-heading">
-          <div>
-            <p class="eyebrow">Work</p>
-            <h2>Proof areas I can keep improving.</h2>
-          </div>
+          <h3>SWIFTO</h3>
           <p>
-            These are not just labels. Each area maps to a practical output: a website, a data
-            workflow, an academic lab, an automation idea, or a video deliverable.
+            A quick-commerce platform concept for delivering groceries, medicines and daily essentials
+            across urban Nepal in 15–30 minutes, with AI-assisted delivery planning.
           </p>
-        </div>
+          <ul class="stack" aria-label="Topics">
+            <li>System design</li><li>Business model</li><li>AI logistics</li>
+          </ul>
+          <a class="project-link" href="https://github.com/DipsonAdhikari/SWIFTO---A-Quick-Commerce-Platform" target="_blank" rel="noopener">
+            <i class="fab fa-github" aria-hidden="true"></i> View repo
+          </a>
+        </article>
 
-        <div class="work-board">
-          <article class="work-card">
-            <span>Portfolio</span>
-            <h3>Personal Website System</h3>
-            <p>Homepage, identity, sections, responsive layout, and content architecture.</p>
-          </article>
-
-          <article class="work-card">
-            <span>Academic Labs</span>
-            <h3>Engineering Practical Work</h3>
-            <p>C/Fortran, VHDL/HDL, 8085/8086 emulator, MATLAB, GPSS, and simulation labs.</p>
-          </article>
-
-          <article class="work-card">
-            <span>Automation</span>
-            <h3>Python and AI Workflow Lab</h3>
-            <p>Python scripts, n8n ideas, AI-assisted coding, data workflows, and small tools.</p>
-          </article>
-
-          <article class="work-card">
-            <span>Creative</span>
-            <h3>Video Editing and AI Video</h3>
-            <p>Short-form editing, pacing, AI visuals, voice workflows, and creator content.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section contact-section reveal" id="contact">
-        <div class="contact-panel">
-          <div>
-            <p class="eyebrow">Contact</p>
-            <h2>Let's build something focused.</h2>
-            <p class="contact-copy">
-              Reach out for web/UI work, Python and automation ideas, data-dashboard support, or
-              Upwork video editing jobs.
-            </p>
+        <!-- IDS -->
+        <article class="card project-card">
+          <span class="card-icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></span>
+          <div class="project-meta">
+            <span class="tag">Security · ML</span>
+            <span class="tag tag-muted">Team of 4 · Final year</span>
           </div>
+          <h3>Network Intrusion Detection</h3>
+          <p>
+            A final-year team project that uses machine learning to detect malicious network traffic,
+            trained and evaluated on the CICIDS benchmark dataset.
+          </p>
+          <ul class="stack" aria-label="Topics">
+            <li>Machine learning</li><li>CICIDS</li><li>Network security</li>
+          </ul>
+        </article>
+      </div>
 
-          <div class="contact-links">
-            <a href="https://www.upwork.com/freelancers/~0199b065434575be6b" target="_blank" rel="noreferrer">
-              <i class="fas fa-cut" aria-hidden="true"></i>
-              <span>Upwork Video Editing</span>
+      <div class="labs">
+        <h3>Academic labs &amp; coursework repos</h3>
+        <ul class="lab-list">
+          <li>
+            <a href="https://github.com/DipsonAdhikari/DatabaseManagementSystem" target="_blank" rel="noopener">
+              <i class="fas fa-database" aria-hidden="true"></i>
+              <span><strong>DBMS on SQL Server</strong> E-commerce schema &amp; queries</span>
             </a>
-            <a href="https://www.linkedin.com/in/dipsonadhikari/" target="_blank" rel="noreferrer">
-              <i class="fab fa-linkedin" aria-hidden="true"></i>
-              <span>LinkedIn</span>
+          </li>
+          <li>
+            <a href="https://github.com/DipsonAdhikari/cisco-packet-tracer" target="_blank" rel="noopener">
+              <i class="fas fa-network-wired" aria-hidden="true"></i>
+              <span><strong>Cisco Packet Tracer</strong> Networking labs</span>
             </a>
-            <a href="https://github.com/DipsonAdhikari" target="_blank" rel="noreferrer">
-              <i class="fab fa-github" aria-hidden="true"></i>
-              <span>GitHub</span>
+          </li>
+          <li>
+            <a href="https://github.com/DipsonAdhikari/Matlab-Data_Communication" target="_blank" rel="noopener">
+              <i class="fas fa-wave-square" aria-hidden="true"></i>
+              <span><strong>Data Communication</strong> MATLAB signal labs</span>
             </a>
-            <a href="https://www.youtube.com/@DipsonAdhikari" target="_blank" rel="noreferrer">
-              <i class="fab fa-youtube" aria-hidden="true"></i>
-              <span>YouTube</span>
+          </li>
+          <li>
+            <a href="https://github.com/DipsonAdhikari/Computer-Graphics" target="_blank" rel="noopener">
+              <i class="fas fa-draw-polygon" aria-hidden="true"></i>
+              <span><strong>Computer Graphics</strong> Animation in Turbo C</span>
             </a>
-            <a href="https://www.facebook.com/Dipson.Adhikari.24/" target="_blank" rel="noreferrer">
-              <i class="fab fa-facebook" aria-hidden="true"></i>
-              <span>Facebook</span>
-            </a>
-            <div class="contact-detail">
-              <i class="fab fa-discord" aria-hidden="true"></i>
-              <span>Discord: dipson02</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section container reveal" id="skills">
+      <div class="section-head">
+        <p class="eyebrow">Skills</p>
+        <h2>Tools I work with.</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="card skill-card skill-primary">
+          <h3><i class="fab fa-js-square" aria-hidden="true"></i> JavaScript &amp; Web</h3>
+          <ul class="chips">
+            <li>JavaScript</li><li>TypeScript</li><li>React</li><li>React Native / Expo</li>
+            <li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>HTML &amp; CSS</li>
+            <li>Supabase</li><li>Vercel</li><li>Discord API</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card skill-primary">
+          <h3><i class="fab fa-python" aria-hidden="true"></i> Python</h3>
+          <ul class="chips">
+            <li>Python</li><li>Django</li><li>Flask</li><li>OpenCV</li>
+            <li>TensorFlow / Keras</li><li>Tkinter</li><li>Automation scripts</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <h3><i class="fas fa-database" aria-hidden="true"></i> Data &amp; BI</h3>
+          <ul class="chips">
+            <li>SQL</li><li>MySQL</li><li>SQL Server (SSMS)</li><li>Supabase</li><li>MongoDB</li>
+            <li>Power BI</li><li>Snowflake</li><li>Hadoop</li><li>Apache Spark</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <h3><i class="fas fa-robot" aria-hidden="true"></i> AI &amp; Automation</h3>
+          <ul class="chips">
+            <li>n8n</li><li>AI agents</li><li>Prompt engineering</li>
+            <li>Data mining</li><li>WEKA</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <h3><i class="fas fa-microchip" aria-hidden="true"></i> Engineering core</h3>
+          <ul class="chips">
+            <li>C</li><li>C++</li><li>DSA</li><li>OOP</li><li>VHDL</li>
+            <li>8085/8086</li><li>MATLAB</li><li>Networking</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <h3><i class="fas fa-video" aria-hidden="true"></i> Video production</h3>
+          <ul class="chips">
+            <li>DaVinci Resolve</li><li>Premiere Pro</li><li>CapCut</li>
+            <li>Sora</li><li>Veo</li><li>Captions &amp; pacing</li>
+          </ul>
+        </article>
+      </div>
+
+      <p class="learning-note">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>
+          <strong>Currently learning:</strong> finishing the full MERN stack (MongoDB, Express, React,
+          Node) and going deeper with Supabase and Vercel.
+        </span>
+      </p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section container reveal" id="education">
+      <div class="section-head">
+        <p class="eyebrow">Education</p>
+        <h2>Where I studied.</h2>
+      </div>
+
+      <div class="education-layout">
+        <ol class="timeline">
+          <li>
+            <span class="timeline-year">2026</span>
+            <div>
+              <h3>Bachelor in Computer Engineering</h3>
+              <p class="timeline-school">Kathmandu Engineering College (IOE, Tribhuvan University)</p>
+              <p class="timeline-grade">Grade: <strong>A</strong></p>
             </div>
+          </li>
+          <li>
+            <span class="timeline-year">+2</span>
+            <div>
+              <h3>Higher Secondary, Science (Computer Science)</h3>
+              <p class="timeline-school">Kathmandu Model College</p>
+              <p class="timeline-grade">Grade: <strong>A</strong></p>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-year">SEE</span>
+            <div>
+              <h3>Secondary Education</h3>
+              <p class="timeline-school">Manakamana Secondary School</p>
+              <p class="timeline-grade">Grade: <strong>A+</strong></p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="coursework">
+          <h3>Key coursework</h3>
+          <details open>
+            <summary>Programming &amp; software</summary>
+            <p>
+              C and Fortran programming, OOP, Data Structures &amp; Algorithms, Software
+              Engineering, OOAD, Operating Systems, DBMS, Information Systems, Internet &amp; Intranet.
+            </p>
+          </details>
+          <details>
+            <summary>Hardware &amp; low-level systems</summary>
+            <p>
+              Digital Logic (HDL/VHDL), Electronic Devices &amp; Circuits, Computer Organization
+              &amp; Architecture, Embedded Systems, 8085/8086 microprocessor programming.
+            </p>
+          </details>
+          <details>
+            <summary>Networks, signals &amp; simulation</summary>
+            <p>
+              Data Communication, Computer Networks &amp; Security, Distributed Systems, Digital
+              Signal Processing, Simulation &amp; Modelling (GPSS, MATLAB, Python, queueing,
+              Markov chains).
+            </p>
+          </details>
+          <details>
+            <summary>Data electives</summary>
+            <p>
+              Data Mining &amp; Warehousing, Big Data Technologies, Data Warehousing &amp; Business
+              Intelligence: classification, clustering, OLAP, Hadoop, MapReduce, HBase,
+              Elasticsearch.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container reveal" id="contact">
+      <div class="contact-panel">
+        <div class="contact-intro">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's work together.</h2>
+          <p>
+            I'm looking for junior developer and data roles, and I take freelance work in
+            web/UI, Python automation, dashboards and video editing. The quickest way to reach me is email.
+          </p>
+
+          <div class="email-row">
+            <a class="email-link" href="mailto:dipson.adk24@gmail.com">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+              dipson.adk24@gmail.com
+            </a>
+            <button class="icon-btn copy-btn" type="button" data-copy="dipson.adk24@gmail.com" aria-label="Copy email address">
+              <i class="far fa-copy" aria-hidden="true"></i>
+            </button>
+            <span class="copy-feedback" role="status" aria-live="polite"></span>
           </div>
         </div>
-      </section>
-    </main>
 
-    <footer class="site-footer">
-      <p>&copy; <span id="year">2026</span> Dipson Adhikari. Computer engineering, code, AI tools, and video work.</p>
-    </footer>
-  </div>
+        <ul class="social-list">
+          <li>
+            <a href="https://www.linkedin.com/in/dipsonadhikari/" target="_blank" rel="noopener">
+              <i class="fab fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/DipsonAdhikari" target="_blank" rel="noopener">
+              <i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.upwork.com/freelancers/~0199b065434575be6b" target="_blank" rel="noopener">
+              <i class="fas fa-briefcase" aria-hidden="true"></i><span>Upwork</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/@DipsonAdhikari" target="_blank" rel="noopener">
+              <i class="fab fa-youtube" aria-hidden="true"></i><span>YouTube</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/Dipson.Adhikari.24/" target="_blank" rel="noopener">
+              <i class="fab fa-facebook" aria-hidden="true"></i><span>Facebook</span>
+            </a>
+          </li>
+          <li>
+            <span class="social-static">
+              <i class="fab fa-discord" aria-hidden="true"></i><span>dipson02</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
 
-  <script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Dipson Adhikari · Kathmandu, Nepal</p>
+      <a href="#home" class="text-link">Back to top <i class="fas fa-arrow-up" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js?v=20261210b"></script>
 </body>
 </html>

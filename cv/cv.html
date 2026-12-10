@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dipson Adhikari — CV</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <!--
+    Source for Dipson-Adhikari-CV.pdf.
+    To regenerate the PDF (from the repo root, Windows/Git Bash):
+    "/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" --headless=new --disable-gpu \
+      --no-pdf-header-footer --print-to-pdf="Dipson-Adhikari-CV.pdf" "file:///$(pwd -W)/cv/cv.html"
+  -->
+  <style>
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --ink: #111816;
+      --muted: #4d5a56;
+      --accent: #0b8a55;
+      --line: #d9e2de;
+      --soft: #eef6f2;
+    }
+
+    html {
+      background: #e9ecea;
+    }
+
+    body {
+      color: var(--ink);
+      font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+      font-size: 9.2pt;
+      line-height: 1.27;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      background: #fff;
+      margin: 24px auto;
+      min-height: 297mm;
+      padding: 10mm 14mm 8mm;
+      width: 210mm;
+    }
+
+    @media print {
+      html { background: #fff; }
+      .page { margin: 0; min-height: auto; }
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: "Space Grotesk", "Segoe UI", Arial, sans-serif;
+      letter-spacing: -0.01em;
+    }
+
+    /* Header */
+    header {
+      align-items: flex-end;
+      border-bottom: 2px solid var(--accent);
+      display: flex;
+      gap: 12mm;
+      justify-content: space-between;
+      padding-bottom: 4mm;
+    }
+
+    h1 {
+      font-size: 24pt;
+      line-height: 1;
+    }
+
+    .role {
+      color: var(--accent);
+      font-size: 11pt;
+      font-weight: 700;
+      margin-top: 1.6mm;
+    }
+
+    .contact {
+      color: var(--muted);
+      display: grid;
+      font-size: 8.8pt;
+      gap: 0.6mm;
+      text-align: right;
+    }
+
+    .contact strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Sections */
+    section {
+      margin-top: 3mm;
+    }
+
+    h2 {
+      color: var(--accent);
+      font-size: 9pt;
+      letter-spacing: 0.14em;
+      margin-bottom: 1.8mm;
+      text-transform: uppercase;
+    }
+
+    .summary {
+      color: #26302d;
+    }
+
+    /* Skills table */
+    .skills {
+      display: grid;
+      gap: 0.6mm 4mm;
+      grid-template-columns: 30mm 1fr;
+    }
+
+    .skills dt {
+      font-weight: 700;
+    }
+
+    .skills dd {
+      color: #26302d;
+    }
+
+    /* Entries */
+    .entry + .entry {
+      margin-top: 1.5mm;
+    }
+
+    .entry-head {
+      align-items: baseline;
+      display: flex;
+      gap: 4mm;
+      justify-content: space-between;
+    }
+
+    h3 {
+      font-size: 10.6pt;
+    }
+
+    h3 .context {
+      color: var(--muted);
+      font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+      font-size: 9.4pt;
+      font-weight: 600;
+      letter-spacing: 0;
+    }
+
+    .date {
+      color: var(--muted);
+      font-size: 8.8pt;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .stack {
+      color: var(--accent);
+      font-size: 8.8pt;
+      font-weight: 600;
+      margin-top: 0.4mm;
+    }
+
+    ul {
+      margin-top: 0.8mm;
+      padding-left: 4.2mm;
+    }
+
+    li {
+      color: #26302d;
+    }
+
+    li + li {
+      margin-top: 0.4mm;
+    }
+
+    li::marker {
+      color: var(--accent);
+    }
+
+    .link {
+      color: var(--muted);
+      font-size: 8.6pt;
+      font-weight: 400;
+    }
+
+    .two-col {
+      display: grid;
+      gap: 6mm;
+      grid-template-columns: 1.35fr 1fr;
+    }
+
+    .coursework {
+      background: var(--soft);
+      border-radius: 2mm;
+      color: #26302d;
+      font-size: 8.8pt;
+      margin-top: 1.4mm;
+      padding: 1.6mm 2.4mm;
+    }
+
+    .meta-list {
+      display: grid;
+      gap: 0.8mm;
+    }
+
+    .meta-list strong {
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <h1>Dipson Adhikari</h1>
+        <p class="role">Computer Engineer · Software Developer · Data &amp; BI</p>
+      </div>
+      <div class="contact">
+        <span><strong>Kathmandu, Nepal</strong> · +977 9840031538</span>
+        <a href="mailto:dipson.adk24@gmail.com">dipson.adk24@gmail.com</a>
+        <a href="https://dipson.com.np">dipson.com.np</a>
+        <span>
+          <a href="https://www.linkedin.com/in/dipsonadhikari/">linkedin.com/in/dipsonadhikari</a> ·
+          <a href="https://github.com/DipsonAdhikari">github.com/DipsonAdhikari</a>
+        </span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p class="summary">
+        Computer Engineering graduate (2026) with hands-on projects in full-stack web and mobile development
+        (Supabase, Vercel, React Native), business intelligence (Power BI) and Python computer vision, backed by a strong base in
+        networks, databases and operating systems. Also a freelance video editor. Looking for a junior
+        developer or data role where I can ship real features and keep learning.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <dl class="skills">
+        <dt>Programming</dt>
+        <dd>JavaScript, TypeScript, Python, SQL, C, C++</dd>
+        <dt>Web &amp; Mobile</dt>
+        <dd>React, React Native (Expo), Node.js, Express.js, REST APIs, HTML, CSS, Supabase, Vercel, Discord API</dd>
+        <dt>Python &amp; AI</dt>
+        <dd>Flask, Django, TensorFlow/Keras, OpenCV, Tkinter, n8n, AI agents, prompt engineering</dd>
+        <dt>Data &amp; BI</dt>
+        <dd>Power BI, Snowflake, SQL Server (SSMS), MySQL, Supabase (PostgreSQL), MongoDB, Hadoop, Spark</dd>
+        <dt>Tools</dt>
+        <dd>Git/GitHub, VS Code, Cisco Packet Tracer, MATLAB, DaVinci Resolve, Premiere Pro, CapCut</dd>
+        <dt>Learning</dt>
+        <dd>Completing the full MERN stack (MongoDB, Express, React, Node); deeper Supabase &amp; Vercel</dd>
+        <dt>Spoken</dt>
+        <dd>Nepali (native), English (professional working proficiency)</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Rising Dawn <span class="context">— Full-stack community website, passion project · <a href="https://risingdawn.vercel.app">risingdawn.vercel.app</a></span></h3>
+          <span class="date">2026</span>
+        </div>
+        <p class="stack">JavaScript · Node.js serverless · Supabase (PostgreSQL) · Discord OAuth2 · Clash of Clans API · Vercel</p>
+        <ul>
+          <li>Built and deployed the website for a gaming community of 8 clans and 370+ members, with live data from the official game API.</li>
+          <li>Built Lazy CWL, a monthly league registration system with Discord sign-in and game-account verification.</li>
+          <li>Built a staff panel with auto-assignment, bulk import, CSV export, login lockout and an activity log.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Ticket Bot <span class="context">— Multi-server Discord support bot · <a href="https://github.com/DipsonAdhikari/ticket-bot">github.com/DipsonAdhikari/ticket-bot</a></span></h3>
+          <span class="date">2026</span>
+        </div>
+        <p class="stack">Node.js · Discord API · Upstash Redis · Vercel</p>
+        <ul>
+          <li>Built a serverless bot with private ticket channels, staff claiming, per-server customisation and HTML transcripts.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>StudyPulse <span class="context">— Personal project, mobile app</span></h3>
+          <span class="date">2026</span>
+        </div>
+        <p class="stack">React Native · Expo · TypeScript · Supabase · Zustand <span class="link">· github.com/DipsonAdhikari/studypulse</span></p>
+        <ul>
+          <li>Built a cross-platform study planner with sign-in, subjects, weekly planner, focus timer, tasks and progress charts.</li>
+          <li>Designed the Supabase (PostgreSQL) schema for profiles, subjects, routines and planner data; managed state with Zustand.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Nepal Sales Performance Dashboard <span class="context">— Data Warehousing &amp; BI</span></h3>
+          <span class="date">2026</span>
+        </div>
+        <p class="stack">Power BI · DAX · Data modelling <span class="link">· github.com/DipsonAdhikari/powerBI-DWBI</span></p>
+        <ul>
+          <li>Built an interactive report on 2019–2025 sales data across Nepal's provinces, with KPIs for sales, units, profit and YoY growth.</li>
+          <li>Visualised sales trend, plan vs. actual by category, segments, regional contribution and a province map.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>GestureFlow <span class="context">— 3rd-year project, team of 4</span></h3>
+          <span class="date">2024</span>
+        </div>
+        <p class="stack">Python · TensorFlow/Keras · OpenCV · Flask · Tkinter</p>
+        <ul>
+          <li>Real-time hand-gesture recognition using a CNN on a live webcam feed to control the computer, with desktop and web apps.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>SWIFTO — Quick-Commerce Platform <span class="context">— 4th-year project, team of 4</span></h3>
+          <span class="date">2025</span>
+        </div>
+        <ul>
+          <li>Designed a platform to deliver groceries, medicines and essentials across urban Nepal in 15–30 minutes.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Network Intrusion Detection System <span class="context">— Final-year project, team of 4</span></h3>
+          <span class="date">2026</span>
+        </div>
+        <ul>
+          <li>A machine-learning system to detect malicious network traffic, trained and evaluated on the CICIDS dataset.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Freelance Video Editor <span class="context">— Upwork &amp; independent clients, remote</span></h3>
+          <span class="date">Present</span>
+        </div>
+        <ul>
+          <li>Edit short-form and creator videos (pacing, captions, colour, sound) in DaVinci Resolve, Premiere Pro and CapCut.</li>
+          <li>Use AI tools (Sora, Veo, AI voice) to create visuals and speed up turnaround for clients.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Bachelor in Computer Engineering <span class="context">— Kathmandu Engineering College (IOE, Tribhuvan University) · Grade A</span></h3>
+          <span class="date">2026</span>
+        </div>
+        <p class="coursework">
+          <strong>Coursework:</strong> DSA, OOP, DBMS, Operating Systems, Computer Networks &amp; Security, Software
+          Engineering, Embedded Systems, Simulation &amp; Modelling, Data Mining &amp; Warehousing, Big Data, DWBI.
+        </p>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>+2 Science, Computer Science <span class="context">— Kathmandu Model College · Grade A</span></h3>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <h3>Secondary Education (SEE) <span class="context">— Manakamana Secondary School · Grade A+</span></h3>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
